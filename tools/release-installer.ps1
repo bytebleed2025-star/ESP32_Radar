@@ -46,7 +46,7 @@ try {
   }
 
   if (-not $SkipBuild) {
-    foreach ($env in @("esp32dev", "esp32dev-177", "esp32dev-nextion")) {
+    foreach ($env in @("esp32dev", "esp32dev-177", "esp32dev-fast", "esp32dev-177-fast", "esp32dev-nextion")) {
       Write-Host "`nBuilding $env..."
       Invoke-External "pio" @("run", "-e", $env)
     }

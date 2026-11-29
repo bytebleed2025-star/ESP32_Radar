@@ -17,9 +17,11 @@ if (-not $bootApp0) {
 }
 
 $variants = @(
-  @{ env = "esp32dev";         dir = "180";     manifest = "manifest-180.json" },
-  @{ env = "esp32dev-177";     dir = "177";     manifest = "manifest-177.json" },
-  @{ env = "esp32dev-nextion"; dir = "nextion"; manifest = "manifest-nextion.json" }
+  @{ env = "esp32dev";           dir = "180";        manifest = "manifest-180.json" },
+  @{ env = "esp32dev-177";       dir = "177";        manifest = "manifest-177.json" },
+  @{ env = "esp32dev-fast";      dir = "180-fast";   manifest = "manifest-180-fast.json" },
+  @{ env = "esp32dev-177-fast";  dir = "177-fast";   manifest = "manifest-177-fast.json" },
+  @{ env = "esp32dev-nextion";   dir = "nextion";    manifest = "manifest-nextion.json" }
 )
 
 foreach ($v in $variants) {

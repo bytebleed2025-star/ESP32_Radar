@@ -1,0 +1,27 @@
+﻿{
+    "name":  "LACAK Radar - ST7735 1.8\" (10 MHz)",
+    "version":  "2.0.3",
+    "builds":  [
+                   {
+                       "chipFamily":  "ESP32",
+                       "parts":  [
+                                     {
+                                         "path":  "firmware/180-fast/bootloader.bin",
+                                         "offset":  4096
+                                     },
+                                     {
+                                         "path":  "firmware/180-fast/partitions.bin",
+                                         "offset":  32768
+                                     },
+                                     {
+                                         "path":  "firmware/180-fast/boot_app0.bin",
+                                         "offset":  57344
+                                     },
+                                     {
+                                         "path":  "firmware/180-fast/firmware.bin",
+                                         "offset":  65536
+                                     }
+                                 ]
+                   }
+               ]
+}
